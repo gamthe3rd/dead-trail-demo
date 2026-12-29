@@ -5,6 +5,7 @@ Dead Trail is a demo in the making. Every update is written down here, newest fi
 ## Rev 29, December 29, 2026
 
 **New**
+- A Windows version with an installer, next to the browser version and the zip.
 - Level 1: the squirrels are here. The first one bites, and shows you how to treat a wound.
 - Four gun parts to find, fitted in your bag under Weapons: a rubber grip in level 1, a longer magazine in level 2, a front grip and a red dot sight in level 3.
 - The loading screen says when it is your first load, and that this one takes the longest.
