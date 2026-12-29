@@ -32,7 +32,8 @@ jobs:
           exit 0
       - name: Release
         shell: powershell
-        env: { GH_TOKEN: ${{ github.token }} }
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           $f = 'tool\out\Dead-Trail-Demo-Setup.exe'
           if (-not (Test-Path $f)) { throw 'no installer' }
