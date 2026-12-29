@@ -2,6 +2,14 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Rev 29, fifth update, December 29, 2026
+
+**Better**
+- Levels 1 and 2: more bandages in the middle, where they ran out.
+- Level 1: two more boxes of 9 mm along the trail.
+- Level 2: repaired an error that could interrupt the boss's movement for a moment.
+- Zombies no longer drop alcohol pads when you already carry plenty.
+
 ## Rev 29, fourth update, December 29, 2026
 
 **New**
