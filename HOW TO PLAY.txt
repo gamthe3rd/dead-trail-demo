@@ -1,0 +1,30 @@
+DEAD TRAIL - DEMO
+
+HOW TO PLAY
+1. Unzip first: right-click the zip file and choose "Extract All".
+2. Open the new folder and double-click PLAY (it may be shown as PLAY.cmd).
+3. The game opens in your web browser. Chrome or Edge works best.
+4. A small black window stays open while you play. Close it when you are done.
+
+If Windows says "Windows protected your PC": click "More info", then "Run anyway".
+Windows shows this for games from makers it does not know yet.
+
+THE FIRST START IS SLOW
+Your graphics card prepares every level once. The bar can stand still near the
+end for a while. It is still working. After that a level starts much faster.
+
+YOU NEED
+- Windows 10 or 11
+- a real graphics card (NVIDIA RTX 3060 or better is what we aim for)
+- about 2 GB of free space
+- headphones, if you have them
+- mouse and keyboard, or a controller
+
+IF IT RUNS SLOWLY
+Settings, Graphics, choose a lower preset. Close other games and browser tabs.
+On a laptop: plug it in, and choose the fast graphics card for your browser in
+the Windows display settings, under Graphics.
+
+This game is dark, loud and very bloody. It is not for children.
+
+GAM3 Studios.
