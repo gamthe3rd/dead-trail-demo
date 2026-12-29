@@ -2,6 +2,18 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Rev 29, third update, December 29, 2026
+
+**Better**
+- Level 1: the gorilla goes on getting easier for whoever falls to him again and again.
+- Level 2: ammunition on the long stretch where there was none, and a little before it.
+- Level 3: ammunition and bandages before the hall of the giant spider.
+- Level 4: ammunition by the fuse box, and fewer attacks at once by the detonator handle.
+
+**Fixed**
+- A bag full of medicine no longer keeps you from picking up ammunition. The last three places are kept for it.
+- Whoever died with a full bag did not always get the ammunition back that he should.
+- Level 3: a medical pouch could be taken through a wall.
 ## Rev 29, second update, December 29, 2026
 
 **Better**
