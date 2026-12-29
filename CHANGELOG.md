@@ -2,6 +2,17 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Rev 29, fourth update, December 29, 2026
+
+**New**
+- Boxes with ten alcohol pads, in every level. One box takes one place in the bag. Zombies sometimes carry pads too.
+
+**Better**
+- You start with three alcohol pads instead of one, and get up with three after a death.
+- Clean a wound and then wrap it: only then does an infection fade quickly.
+- Level 1: the gorilla can now be beaten by a real beginner too. His throw also gets weaker after a few falls, and from the third fall on one eye you shot out stays out.
+- Level 1: whoever has died to the three men late on the trail meets the third one later.
+
 ## Rev 29, third update, December 29, 2026
 
 **Better**
