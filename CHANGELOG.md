@@ -2,6 +2,11 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Version 2.9.7, December 29, 2026
+
+**Better**
+- Level 2: the boss fight gets easier after each death, up to the third. The first try is as hard as it was.
+
 ## Version 2.9.6, December 29, 2026
 
 **Fixed**
