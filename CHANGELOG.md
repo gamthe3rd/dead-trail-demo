@@ -2,6 +2,18 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Version 2.9.9, December 29, 2026
+
+**New**
+- Three saves. A new game asks which one to use, and the other two stay as they are. Load game shows the level, the time played and the date of each.
+- The save you already have is Save 1. You do not have to do anything.
+
+**Better**
+- After an update, your last save from the version before is kept as a backup.
+
+**Fixed**
+- A new game in level 1 could change your old save before you reached the first checkpoint.
+
 ## Version 2.9.8, December 29, 2026
 
 **Fixed**

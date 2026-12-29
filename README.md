@@ -2,7 +2,7 @@
 
 A first-person body-cam horror shooter. Night woods, a flooded swamp, a steelworks and an underground station. Four levels, and something is wrong with the animals.
 
-**Version 2.9** (newest update: 2.9.8, December 29, 2026)
+**Version 2.9** (newest update: 2.9.9, December 29, 2026)
 
 **This is an early demo, still rough in places. It is not the final version of the demo, and certainly not the finished game.** Four levels are here, about half an hour each depending on how you play. Twenty are planned. Things will still change, and some of what you see will be replaced by something better. What changed in each update is in the [release notes](CHANGELOG.md).
 
