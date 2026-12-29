@@ -10,11 +10,11 @@ InstallDirRegKey HKCU "Software\GAM3 Studios\${N}" "Folder"
 RequestExecutionLevel user
 SetCompressor zlib
 BrandingText "GAM3 Studios"
-VIProductVersion "0.29.0.0"
+VIProductVersion "2.9.6.0"
 VIAddVersionKey "ProductName" "${N}"
 VIAddVersionKey "CompanyName" "GAM3 Studios"
 VIAddVersionKey "FileDescription" "${N} Setup"
-VIAddVersionKey "FileVersion" "0.29.0.0"
+VIAddVersionKey "FileVersion" "2.9.6.0"
 VIAddVersionKey "LegalCopyright" "GAM3 Studios"
 !define MUI_ICON "${HERE}\inside\icon.ico"
 !define MUI_UNICON "${HERE}\inside\icon.ico"

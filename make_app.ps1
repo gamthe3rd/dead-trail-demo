@@ -1,11 +1,11 @@
-﻿# Dead Trail Demo as a Windows program, and its installer. Source: the finished public demo folder. Uploads nothing.
+# Dead Trail Demo as a Windows program, and its installer. Source: the finished public demo folder. Uploads nothing.
 param([string]$game,[switch]$NoSetup,[string]$dl)
 $ErrorActionPreference='Stop'; $a=$PSScriptRoot; $o="$a\out\Dead Trail Demo"; $u=New-Object Text.UTF8Encoding($false)
 if(Test-Path $o){ Remove-Item $o -Recurse -Force }; New-Item -ItemType Directory -Force "$o\licenses" | Out-Null
 robocopy "$dl\electron" $o /E /XD locales /XF default_app.asar LICENSE LICENSES.chromium.html version /NFL /NDL /NJH /NJS /NP | Out-Null
 New-Item -ItemType Directory -Force "$o\locales" | Out-Null; Copy-Item "$dl\electron\locales\en-US.pak" "$o\locales"; Copy-Item "$dl\electron\LICENSE" "$o\licenses\window.txt"; Copy-Item "$dl\electron\LICENSES.chromium.html" "$o\licenses\window-parts.html"
 Rename-Item "$o\electron.exe" 'Dead Trail Demo.exe'; $x="$o\Dead Trail Demo.exe"
-& "$dl\r\rcedit-x64.exe" $x --set-icon "$a\inside\icon.ico" --set-version-string ProductName 'Dead Trail Demo' --set-version-string FileDescription 'Dead Trail Demo' --set-version-string CompanyName 'GAM3 Studios' --set-version-string LegalCopyright 'GAM3 Studios' --set-version-string OriginalFilename 'Dead Trail Demo.exe' --set-version-string InternalName 'Dead Trail Demo' --set-file-version 0.29.0 --set-product-version 0.29.0; if($LASTEXITCODE){ throw 'rcedit' }
+& "$dl\r\rcedit-x64.exe" $x --set-icon "$a\inside\icon.ico" --set-version-string ProductName 'Dead Trail Demo' --set-version-string FileDescription 'Dead Trail Demo' --set-version-string CompanyName 'GAM3 Studios' --set-version-string LegalCopyright 'GAM3 Studios' --set-version-string OriginalFilename 'Dead Trail Demo.exe' --set-version-string InternalName 'Dead Trail Demo' --set-file-version 2.9.6 --set-product-version 2.9.6; if($LASTEXITCODE){ throw 'rcedit' }
 Add-Type -TypeDefinition @"
 using System; using System.IO; using System.Text; using System.Collections.Generic;
 public static class Pack { class D { public SortedDictionary<string,object> k=new SortedDictionary<string,object>(StringComparer.Ordinal); }

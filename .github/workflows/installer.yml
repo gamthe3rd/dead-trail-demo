@@ -38,5 +38,5 @@ jobs:
           $f = 'tool\out\Dead-Trail-Demo-Setup.exe'
           if (-not (Test-Path $f)) { throw 'no installer' }
           $v = (Get-Content tool\VERSION).Trim()
-          gh release create $v $f --repo $env:GITHUB_REPOSITORY --target main --title "Dead Trail Demo" --notes-file tool\NOTES.md --latest
+          gh release create $v $f --repo $env:GITHUB_REPOSITORY --target main --title "Dead Trail Demo, version $($v.TrimStart('v'))" --notes-file tool\NOTES.md --latest
           if ($LASTEXITCODE) { throw 'release' }
