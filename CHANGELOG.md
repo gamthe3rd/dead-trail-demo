@@ -2,6 +2,16 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Rev 29, sixth update, December 29, 2026
+
+**Fixed**
+- Level 1: the picture stood still at David if you walked up to him with the knife in hand. The same fault was in scenes in levels 2 and 3.
+
+**Better**
+- If something goes wrong in a scene, in your hands or in the picture, the game now carries on instead of standing still. The pause menu then shows what was noted.
+- An infected wound no longer closes under a bandage if you did not clean it first. One alcohol pad puts it right.
+- A scratch too small to be treated no longer gets infected.
+
 ## Rev 29, fifth update, December 29, 2026
 
 **Better**
