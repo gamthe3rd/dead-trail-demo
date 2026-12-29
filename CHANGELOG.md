@@ -2,7 +2,7 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
-## Rev 29, sixth update, December 29, 2026
+## Version 2.9.6, December 29, 2026
 
 **Fixed**
 - Level 1: the picture stood still at David if you walked up to him with the knife in hand. The same fault was in scenes in levels 2 and 3.
@@ -12,7 +12,7 @@ Dead Trail is a demo in the making. Every update is written down here, newest fi
 - An infected wound no longer closes under a bandage if you did not clean it first. One alcohol pad puts it right.
 - A scratch too small to be treated no longer gets infected.
 
-## Rev 29, fifth update, December 29, 2026
+## Version 2.9.5, December 29, 2026
 
 **Better**
 - Levels 1 and 2: more bandages in the middle, where they ran out.
@@ -20,7 +20,7 @@ Dead Trail is a demo in the making. Every update is written down here, newest fi
 - Level 2: repaired an error that could interrupt the boss's movement for a moment.
 - Zombies no longer drop alcohol pads when you already carry plenty.
 
-## Rev 29, fourth update, December 29, 2026
+## Version 2.9.4, December 29, 2026
 
 **New**
 - Boxes with ten alcohol pads, in every level. One box takes one place in the bag. Zombies sometimes carry pads too.
@@ -31,7 +31,7 @@ Dead Trail is a demo in the making. Every update is written down here, newest fi
 - Level 1: the gorilla can now be beaten by a real beginner too. His throw also gets weaker after a few falls, and from the third fall on one eye you shot out stays out.
 - Level 1: whoever has died to the three men late on the trail meets the third one later.
 
-## Rev 29, third update, December 29, 2026
+## Version 2.9.3, December 29, 2026
 
 **Better**
 - Level 1: the gorilla goes on getting easier for whoever falls to him again and again.
@@ -43,7 +43,7 @@ Dead Trail is a demo in the making. Every update is written down here, newest fi
 - A bag full of medicine no longer keeps you from picking up ammunition. The last three places are kept for it.
 - Whoever died with a full bag did not always get the ammunition back that he should.
 - Level 3: a medical pouch could be taken through a wall.
-## Rev 29, second update, December 29, 2026
+## Version 2.9.2, December 29, 2026
 
 **Better**
 - Levels 2, 3 and 4: ammunition and bandages now lie along the way, where you run out of them, instead of far off to the side.
@@ -55,7 +55,7 @@ Dead Trail is a demo in the making. Every update is written down here, newest fi
 **Fixed**
 - Things to pick up no longer lie on top of each other or half inside something else.
 
-## Rev 29, December 29, 2026
+## Version 2.9.1, December 29, 2026
 
 **New**
 - A Windows version with an installer, next to the browser version and the zip.
