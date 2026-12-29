@@ -1,0 +1,41 @@
+name: Windows installer
+on:
+  push:
+    branches: [windows]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: tool }
+      - uses: actions/checkout@v4
+        with: { ref: main, path: game }
+      - name: Parts
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue'
+          mkdir dl\electron, dl\nsis, dl\r | Out-Null
+          function Get-Part($url, $to, $sha) { Invoke-WebRequest $url -OutFile $to -UseBasicParsing; if ((Get-FileHash $to).Hash -ne $sha) { throw "checksum $to" } }
+          Get-Part 'https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-win32-x64.zip' dl\e.zip '995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3'
+          Get-Part 'https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis%402.0.4/nsis-bundle-3.13.tar.gz' dl\n.tar.gz 'c18e9ad9684cf4c5bbd7b768cbf1b056d40771d7bd9ae1b513346452decf89d2'
+          Get-Part 'https://github.com/electron/rcedit/releases/download/v2.0.0/rcedit-x64.exe' dl\r\rcedit-x64.exe '3e7801db1a5edbec91b49a24a094aad776cb4515488ea5a4ca2289c400eade2a'
+          Expand-Archive dl\e.zip dl\electron
+          tar -xzf dl\n.tar.gz -C dl\nsis
+          if ($LASTEXITCODE) { throw 'nsis' }
+      - name: Installer
+        shell: powershell
+        run: |
+          & "$PWD\tool\make_app.ps1" -game "$PWD\game" -dl "$PWD\dl"
+          exit 0
+      - name: Release
+        shell: powershell
+        env: { GH_TOKEN: ${{ github.token }} }
+        run: |
+          $f = 'tool\out\Dead-Trail-Demo-Setup.exe'
+          if (-not (Test-Path $f)) { throw 'no installer' }
+          $v = (Get-Content tool\VERSION).Trim()
+          gh release create $v $f --repo $env:GITHUB_REPOSITORY --target main --title "Dead Trail Demo" --notes-file tool\NOTES.md --latest
+          if ($LASTEXITCODE) { throw 'release' }
