@@ -10,11 +10,11 @@ InstallDirRegKey HKCU "Software\GAM3 Studios\${N}" "Folder"
 RequestExecutionLevel user
 SetCompressor zlib
 BrandingText "GAM3 Studios"
-VIProductVersion "2.9.7.0"
+VIProductVersion "2.9.8.0"
 VIAddVersionKey "ProductName" "${N}"
 VIAddVersionKey "CompanyName" "GAM3 Studios"
 VIAddVersionKey "FileDescription" "${N} Setup"
-VIAddVersionKey "FileVersion" "2.9.7.0"
+VIAddVersionKey "FileVersion" "2.9.8.0"
 VIAddVersionKey "LegalCopyright" "GAM3 Studios"
 !define MUI_ICON "${HERE}\inside\icon.ico"
 !define MUI_UNICON "${HERE}\inside\icon.ico"
@@ -38,7 +38,7 @@ Section
   WriteRegStr HKCU "Software\GAM3 Studios\${N}" "Folder" "$INSTDIR"
   WriteRegStr HKCU "${K}" "DisplayName" "${N}"
   WriteRegStr HKCU "${K}" "Publisher" "GAM3 Studios"
-  WriteRegStr HKCU "${K}" "DisplayVersion" "0.29"
+  WriteRegStr HKCU "${K}" "DisplayVersion" "2.9.8"
   WriteRegStr HKCU "${K}" "DisplayIcon" "$INSTDIR\${N}.exe"
   WriteRegStr HKCU "${K}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
   WriteRegDWORD HKCU "${K}" "NoModify" 1

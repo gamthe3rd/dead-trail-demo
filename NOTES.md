@@ -6,7 +6,11 @@ The first load of every level takes the longest. After that it is much faster. V
 
 **This is an early demo, still rough in places. It is not the final version, and not the finished game.**
 
-## Version 2.9.7, December 29, 2026
+## Version 2.9.8, December 29, 2026
+
+**Fixed**
+- Level 4: Continue after the last screen left you at the end of the railway with nothing more happening. The ending now comes again.
+- Level 2: the help you get after dying at the boss was forgotten halfway through the fight.
 
 **Better**
-- Level 2: the boss fight gets easier after each death, up to the third. The first try is as hard as it was.
+- The hint to aim for the head comes back whenever a run of rounds goes into the body. It was only shown once per level.
