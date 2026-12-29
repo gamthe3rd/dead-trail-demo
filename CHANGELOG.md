@@ -2,6 +2,15 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Version 2.9.8, December 29, 2026
+
+**Fixed**
+- Level 4: Continue after the last screen left you at the end of the railway with nothing more happening. The ending now comes again.
+- Level 2: the help you get after dying at the boss was forgotten halfway through the fight.
+
+**Better**
+- The hint to aim for the head comes back whenever a run of rounds goes into the body. It was only shown once per level.
+
 ## Version 2.9.7, December 29, 2026
 
 **Better**
