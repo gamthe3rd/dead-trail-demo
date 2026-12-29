@@ -6,12 +6,7 @@ The first load of every level takes the longest. After that it is much faster. V
 
 **This is an early demo, still rough in places. It is not the final version, and not the finished game.**
 
-## Version 2.9.6, December 29, 2026
-
-**Fixed**
-- Level 1: the picture stood still at David if you walked up to him with the knife in hand. The same fault was in scenes in levels 2 and 3.
+## Version 2.9.7, December 29, 2026
 
 **Better**
-- If something goes wrong in a scene, in your hands or in the picture, the game now carries on instead of standing still. The pause menu then shows what was noted.
-- An infected wound no longer closes under a bandage if you did not clean it first. One alcohol pad puts it right.
-- A scratch too small to be treated no longer gets infected.
+- Level 2: the boss fight gets easier after each death, up to the third. The first try is as hard as it was.
