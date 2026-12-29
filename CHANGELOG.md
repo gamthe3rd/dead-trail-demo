@@ -2,6 +2,18 @@
 
 Dead Trail is a demo in the making. Every update is written down here, newest first.
 
+## Rev 29, second update, December 29, 2026
+
+**Better**
+- Levels 2, 3 and 4: ammunition and bandages now lie along the way, where you run out of them, instead of far off to the side.
+- Level 2: what lies on the bank is pointed out from further away.
+- Levels 2, 3 and 4: fewer attacks at the same moment in the hardest places.
+- Level 4: a new place to start again in the caves.
+- Levels 2 and 3: whoever falls to the boss gets a somewhat fairer fight the next time.
+
+**Fixed**
+- Things to pick up no longer lie on top of each other or half inside something else.
+
 ## Rev 29, December 29, 2026
 
 **New**
