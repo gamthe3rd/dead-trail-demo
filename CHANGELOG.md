@@ -1,0 +1,44 @@
+# Release notes
+
+Dead Trail is a demo in the making. Every update is written down here, newest first.
+
+## Rev 29, December 29, 2026
+
+**New**
+- Level 1: the squirrels are here. The first one bites, and shows you how to treat a wound.
+- Four gun parts to find, fitted in your bag under Weapons: a rubber grip in level 1, a longer magazine in level 2, a front grip and a red dot sight in level 3.
+- The loading screen says when it is your first load, and that this one takes the longest.
+
+**Better**
+- Ammunition and healing supplies are balanced again in all four levels, with more to find before the bosses.
+- Level 1: fewer attacks at the same moment on the last stretch, and whoever falls to the boss gets a somewhat fairer fight the next time.
+- Your flashlight stays up while you treat a wound, open the bag or lie on the ground.
+- Level 4: the giant bat moves differently. It stays low, circles you, and you can see its blows coming.
+- Loading: the longest standstill of the loading screen is a good deal shorter.
+
+**Fixed**
+- Levels 3 and 4: the dead no longer reach round the corner of a wall, or pace up and down behind a thin one.
+- Level 2: the shadow on a snake's neck no longer looks like a cut, and bodies in the water no longer have a pale edge.
+- Blood on a bandage no longer shows little squares.
+
+## Second update, December 29, 2026
+
+- The small hitch every second and the slow second after loading are gone.
+- No more freezes when somebody new comes out of the dark or an alligator comes near.
+- Level 2: new movement for the big snakes.
+- The bag opens at once, even in the first seconds of a level.
+
+## First update, December 29, 2026
+
+- Shooting next to trees and picking things up no longer hold the game up.
+- The browser keeps the game's files, so a second visit starts much sooner.
+
+## First version, December 28, 2026
+
+- Four levels: Hollow Creek Trail, the swamp, the steelworks and the station.
+
+## Known problems
+
+- The first load of every level is long.
+- Level 2 is the heaviest level. Weaker graphics cards run it at a lower setting.
+- Windows may warn about the installer, because the program is new and not signed yet.

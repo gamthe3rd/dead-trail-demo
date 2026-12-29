@@ -2,13 +2,27 @@
 
 A first-person body-cam horror shooter. Night woods, a flooded swamp, a steelworks and an underground station. Four levels, and something is wrong with the animals.
 
-Built entirely with Three.js and JavaScript, without a game engine. It began with one question: how real can a game look and feel inside an ordinary web page?
+**This is an early demo, still rough in places. It is not the final version of the demo, and certainly not the finished game.** Four levels are here, about half an hour each depending on how you play. Twenty are planned. Things will still change, and some of what you see will be replaced by something better. What changed in each update is in the [release notes](CHANGELOG.md).
 
+## Why it exists
+
+It began with one question: how real can a game look and feel inside an ordinary web page?
+
+Dead Trail is written in JavaScript with Three.js. There is no game engine underneath. The creatures, the weapons, the physics, the water, the wounds and the way a hand closes around a magazine are all its own code. I love writing JavaScript, and I want to show how far it can go.
+
+If you like it, tell somebody, show it to somebody, or [write down what you think](https://github.com/gamthe3rd/dead-trail-demo/issues). The more people talk about it, the more gets made.
 ## [Play it in your browser](https://gamthe3rd.github.io/dead-trail-demo/)
 
-Nothing to download or install. Use Chrome or Edge on a Windows computer with a real graphics card. The first start of every level is slow, because the game is fetched and your graphics card prepares it once.
+Nothing to download or install. Use Chrome or Edge on a Windows computer with a real graphics card. The first start of every level takes the longest, possibly a few minutes. If the picture stands still, it is still working. Next time is much faster.
 
-## [Or download it](https://github.com/gamthe3rd/dead-trail-demo/archive/refs/heads/main.zip)
+## [Or install it on Windows](https://github.com/gamthe3rd/dead-trail-demo/releases/latest/download/Dead-Trail-Demo-Setup.exe)
+
+1. Download **Dead-Trail-Demo-Setup.exe**, about 1 GB.
+2. Open it, choose **Install**, and wait a moment.
+3. Choose **Play now**, or use the Dead Trail Demo icon on your desktop.
+
+If Windows shows a blue warning, choose **More info**, then **Run anyway**. It appears because the program is new and not signed yet. You can remove the game like any other program, under Settings, Apps.
+## [Or download the files](https://github.com/gamthe3rd/dead-trail-demo/archive/refs/heads/main.zip)
 One zip file, a little under 1 GB. No account and no installation needed.
 
 1. **Unzip it first.** Right-click the zip and choose **Extract All**.
@@ -61,7 +75,7 @@ Press any controller button once if the browser has not noticed it. Browsers may
 - Zombies die only from headshots: three each, four for the last one. Body shots knock them back and stagger them, but less than a headshot.
 - Shoot a zombie in the leg and it goes down, then crawls after you. It still needs headshots to die.
 - The silverback is hurt only through his eyes. Shoot out both, his skull breaks open, then shoot the brain. Once blind he hunts by sound, so fire, then move away slowly. If he picks you up, hitting an eye makes him drop you; otherwise he throws you. He also digs up stones and throws them: when he reaches into the ground, get ready to step aside.
-- Raccoons take two body shots, the opossum three. One head shot or one good strike with the knife ends either. The opossum may only be playing dead.
+- The opossum takes three body shots. One head shot or one good strike with the knife ends it. The opossum may only be playing dead.
 - Swamp zombies follow the same rules. Some come up out of the water.
 - Alligators dive when hit and come up closer. If one clamps on and rolls, keep shooting it: three hits make it let go.
 - The giant alligator: shoot out both eyes (several shots each). Its mouth opens and a snake comes out. Shoot the snake's head until the skull breaks, then shoot the brain. On some strikes you get a short chance to catch its jaws (Space, or A on a controller) and hold them off. On the others it bites.
